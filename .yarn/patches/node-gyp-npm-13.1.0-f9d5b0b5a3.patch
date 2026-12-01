@@ -1,0 +1,32 @@
+diff --git a/lib/install.js b/lib/install.js
+index 3580cdd003b210dd1a93baa759c7cddb05e8c79d..fb76b31c446c21696fd7500cc9c2513f6574d878 100644
+--- a/lib/install.js
++++ b/lib/install.js
+@@ -226,3 +226,4 @@ async function install (gyp, argv) {
++            const downloadedTarPath = path.join(tarExtractDir, '.node-headers.tar.gz')
+             await pipeline(
+               res.body,
+               // content checksum
+@@ -231,13 +232,16 @@ async function install (gyp, argv) {
+                 contentShasums[filename] = checksum
+                 log.verbose('content checksum', filename, checksum)
+               }),
+-              tar.extract({
+-                strip: 1,
+-                cwd: tarExtractDir,
+-                filter: isValid,
+-                onwarn
+-              })
++              createWriteStream(downloadedTarPath, { flags: 'wx' })
+             )
++            await tar.extract({
++              file: downloadedTarPath,
++              strip: 1,
++              cwd: tarExtractDir,
++              filter: isValid,
++              onwarn
++            })
++            await fs.unlink(downloadedTarPath)
+           } catch (err) {
+           // something went wrong downloading the tarball?
+             if (err.code === 'ENOTFOUND') {
