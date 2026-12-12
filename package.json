@@ -93,7 +93,7 @@
     "react-dom": "19.3.1"
   },
   "resolutions": {
-    "dompurify": "3.4.17",
+    "dompurify": "3.5.0",
     "copy-webpack-plugin/serialize-javascript": "7.1.4",
     "moment": "2.31.0",
     "@jest/reporters/glob": "14.0.6",
