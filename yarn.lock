@@ -1209,20 +1209,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@grafana/eslint-config@npm:9.0.0":
-  version: 9.0.0
-  resolution: "@grafana/eslint-config@npm:9.0.0"
+"@grafana/eslint-config@npm:10.0.3":
+  version: 10.0.3
+  resolution: "@grafana/eslint-config@npm:10.0.3"
   peerDependencies:
-    "@stylistic/eslint-plugin-ts": ">=2.9.0"
-    "@typescript-eslint/eslint-plugin": ">=6.18.0"
-    "@typescript-eslint/parser": ">=6.18.0"
-    eslint: ">=8.0.0"
-    eslint-config-prettier: ">=8.8.0"
-    eslint-plugin-jsdoc: ">=46.8.0"
-    eslint-plugin-react: ">=7.33.0"
-    eslint-plugin-react-hooks: ">=7.0.0"
-    typescript: ">=5.2.0"
-  checksum: 10c0/a603561418ff4fae279efb91ffeffee721ae35dfbe33078d8bfa18311a69cfe8249e3d4020141c948cea986ee43b366aced8803a92df48f6abf54e4d71ce9ca9
+    "@stylistic/eslint-plugin": ">=5.0.0"
+    "@typescript-eslint/eslint-plugin": ">=8.9.0"
+    "@typescript-eslint/parser": ">=8.9.0"
+    eslint: ">=8.57.0"
+    eslint-config-prettier: ">=9.1.0"
+    eslint-plugin-jsdoc: ">=50.4.0"
+    eslint-plugin-react: ">=7.37.0"
+    eslint-plugin-react-hooks: ">=7.1.0"
+    typescript: ">=5.5.0"
+  checksum: 10c0/393f128ea2258889e607711a610ebed4b9ddc15c32bddab0b15b9164165eeacbf2a13b264d30a137eab1afcc2d30194339d5335c078c03ecd11755450083843c
   languageName: node
   linkType: hard
 
@@ -6082,7 +6082,7 @@ __metadata:
     "@emotion/css": "npm:11.13.5"
     "@grafana/data": "npm:13.3.1"
     "@grafana/e2e-selectors": "npm:13.3.1"
-    "@grafana/eslint-config": "npm:9.0.0"
+    "@grafana/eslint-config": "npm:10.0.3"
     "@grafana/plugin-e2e": "npm:4.1.1"
     "@grafana/plugin-ui": "npm:0.18.0"
     "@grafana/runtime": "npm:13.3.1"
