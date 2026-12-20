@@ -766,6 +766,19 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@codemirror/merge@npm:^6.1.2, @codemirror/merge@npm:^6.12.3":
+  version: 6.13.0
+  resolution: "@codemirror/merge@npm:6.13.0"
+  dependencies:
+    "@codemirror/language": "npm:^6.0.0"
+    "@codemirror/state": "npm:^6.0.0"
+    "@codemirror/view": "npm:^6.17.0"
+    "@lezer/highlight": "npm:^1.0.0"
+    style-mod: "npm:^4.1.0"
+  checksum: 10c0/a6644f6dd8ce5f9196611372311e84b733b37b432ffea5146eb0425fd67cb396cdce435787abf7bca8b0f20d3265c3246fada130e403535a505317b6241b7c1e
+  languageName: node
+  linkType: hard
+
 "@codemirror/search@npm:^6.0.0":
   version: 6.7.1
   resolution: "@codemirror/search@npm:6.7.1"
@@ -774,6 +787,17 @@ __metadata:
     "@codemirror/view": "npm:^6.37.0"
     crelt: "npm:^1.0.5"
   checksum: 10c0/2930c4139340da4b52f217dc0a7040e36aa122279911894ebb06c5ea7364d91e73c8e195db5610caa9474ef45a99552ad944a416fa9c381a336f1f39bf0e71ad
+  languageName: node
+  linkType: hard
+
+"@codemirror/search@npm:^6.6.0":
+  version: 6.7.3
+  resolution: "@codemirror/search@npm:6.7.3"
+  dependencies:
+    "@codemirror/state": "npm:^6.0.0"
+    "@codemirror/view": "npm:^6.37.0"
+    crelt: "npm:^1.0.5"
+  checksum: 10c0/bbdacb4a26659cbd1a88ed6e7562ebce84a3df72265f7f5ca667a3988e89f006d416f40daa7480e32fb98655caf9af3d37e99128f5722ca3821c89d7c61cbd83
   languageName: node
   linkType: hard
 
@@ -1226,6 +1250,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@grafana/faro-core@npm:2.15.0-alpha.0":
+  version: 2.15.0-alpha.0
+  resolution: "@grafana/faro-core@npm:2.15.0-alpha.0"
+  dependencies:
+    "@opentelemetry/api": "npm:^1.9.0"
+    "@opentelemetry/otlp-transformer": "npm:^0.223.0"
+  checksum: 10c0/b91f730c476598c2b16b08d6fdec4429746cc52cf4983c27c91f22d1e4766d5494c1dbf2ae7b2044728593be2913842656825db50abd357ec749c37f63b30356
+  languageName: node
+  linkType: hard
+
 "@grafana/faro-core@npm:^2.13.0":
   version: 2.13.0
   resolution: "@grafana/faro-core@npm:2.13.0"
@@ -1233,6 +1267,17 @@ __metadata:
     "@opentelemetry/api": "npm:^1.9.0"
     "@opentelemetry/otlp-transformer": "npm:^0.223.0"
   checksum: 10c0/b9a69e3f89f708a6133d4a6bb4f38a96f9a63a0e59a2cf913d3a8a3c60592f9332955da138b12e983cd67cf4224f3e8966032748bfe92c36d79a83dda160083f
+  languageName: node
+  linkType: hard
+
+"@grafana/faro-web-sdk@npm:2.15.0-alpha.0":
+  version: 2.15.0-alpha.0
+  resolution: "@grafana/faro-web-sdk@npm:2.15.0-alpha.0"
+  dependencies:
+    "@grafana/faro-core": "npm:2.15.0-alpha.0"
+    ua-parser-js: "npm:1.0.41"
+    web-vitals: "npm:^6.0.0"
+  checksum: 10c0/fe9e75cbf4d83a19085b77e1f660f0fc0961af9f35e906e25e114c96367847220e4f47945b1e9c774fc4ae2eb95e17ea551a80a45bb3767344b7a9cd6f8554ff
   languageName: node
   linkType: hard
 
@@ -1381,6 +1426,92 @@ __metadata:
   version: 2.2.0
   resolution: "@grafana/tsconfig@npm:2.2.0"
   checksum: 10c0/7e1adaa93888a9d82c2ed3a487eaa5901032cd206e61efe31be29590ad679c3dad15cb337c0adc7cac00f061bc12d7b5b42a7a5bca60a39e484ec02e1fa1cc70
+  languageName: node
+  linkType: hard
+
+"@grafana/ui@npm:100.0.0":
+  version: 100.0.0
+  resolution: "@grafana/ui@npm:100.0.0"
+  dependencies:
+    "@codemirror/autocomplete": "npm:^6.20.1"
+    "@codemirror/lang-go": "npm:^6.0.1"
+    "@codemirror/lang-html": "npm:^6.4.11"
+    "@codemirror/lang-javascript": "npm:^6.2.5"
+    "@codemirror/lang-json": "npm:^6.0.2"
+    "@codemirror/lang-markdown": "npm:^6.5.1"
+    "@codemirror/lang-sql": "npm:^6.10.0"
+    "@codemirror/lang-xml": "npm:^6.1.0"
+    "@codemirror/lang-yaml": "npm:^6.1.3"
+    "@codemirror/language": "npm:^6.12.3"
+    "@codemirror/legacy-modes": "npm:^6.5.4"
+    "@codemirror/merge": "npm:^6.12.3"
+    "@codemirror/search": "npm:^6.6.0"
+    "@codemirror/state": "npm:^6.6.0"
+    "@codemirror/view": "npm:^6.41.0"
+    "@emotion/css": "npm:^11.13.5"
+    "@emotion/react": "npm:^11.14.0"
+    "@emotion/serialize": "npm:^1.3.3"
+    "@floating-ui/react": "npm:^0.27.19"
+    "@grafana/faro-web-sdk": "npm:2.15.0-alpha.0"
+    "@grafana/react-data-grid": "npm:7.0.0-beta.60"
+    "@hello-pangea/dnd": "npm:^18.0.1"
+    "@lezer/highlight": "npm:^1.2.5"
+    "@monaco-editor/react": "npm:^4.7.0"
+    "@popperjs/core": "npm:^2.11.8"
+    "@rc-component/cascader": "npm:^1.9.0"
+    "@rc-component/drawer": "npm:^1.3.0"
+    "@rc-component/slider": "npm:^1.0.1"
+    "@rc-component/tooltip": "npm:^1.4.0"
+    "@react-aria/dialog": "npm:^3.5.31"
+    "@react-aria/focus": "npm:^3.21.2"
+    "@react-aria/overlays": "npm:^3.30.0"
+    "@tanstack/react-virtual": "npm:^3.5.1"
+    "@types/lodash": "npm:^4.17.25"
+    "@types/react-table": "npm:^7.7.20"
+    "@uiw/react-codemirror": "npm:^4.25.9"
+    calculate-size: "npm:^1.1.1"
+    clsx: "npm:^2.1.1"
+    date-fns: "npm:^4.1.0"
+    downshift: "npm:^9.0.6"
+    hoist-non-react-statics: "npm:^3.3.2"
+    immutable: "npm:^5.1.5"
+    is-hotkey: "npm:^0.2.0"
+    lodash: "npm:^4.17.23"
+    micro-memoize: "npm:^5.0.0"
+    monaco-editor: "npm:^0.34.1"
+    ol: "npm:^10.10.0"
+    prismjs: "npm:^1.30.0"
+    react-calendar: "npm:^6.0.0"
+    react-codemirror-merge: "npm:^4.25.12"
+    react-colorful: "npm:^5.6.1"
+    react-custom-scrollbars-2: "npm:^4.5.0"
+    react-dropzone: "npm:^20.0.0"
+    react-highlight-words: "npm:^1.0.0"
+    react-hook-form: "npm:^7.49.2"
+    react-inlinesvg: "npm:^4.6.0"
+    react-loading-skeleton: "npm:^3.5.0"
+    react-router-dom: "npm:^5.3.4"
+    react-router-dom-v5-compat: "npm:^6.26.1"
+    react-select: "npm:^5.10.2"
+    react-table: "npm:^7.8.0"
+    react-transition-group: "npm:^4.4.5"
+    react-use: "npm:^17.6.1"
+    react-window: "npm:^1.8.11"
+    rxjs: "npm:^7.8.2"
+    slate: "npm:^0.47.9"
+    slate-plain-serializer: "npm:^0.7.13"
+    slate-react: "npm:^0.22.10"
+    tinycolor2: "npm:^1.6.0"
+    uplot: "npm:^1.6.32"
+    uwrap: "npm:^0.1.2"
+  peerDependencies:
+    "@grafana/data": ">=13 <14"
+    "@grafana/e2e-selectors": ">=13 <14"
+    "@grafana/i18n": ">=13 <14"
+    "@grafana/schema": ">=13 <14"
+    react: ">=19"
+    react-dom: ">=19"
+  checksum: 10c0/0206108bcd6e259f6b6f0bcdad01285da86a5595478c2caac8c85bd4a04ab2566dea7c62d24be2cf11905182bd40b28cb5fe53065ff27b230cd16e269d273d9a
   languageName: node
   linkType: hard
 
@@ -3769,6 +3900,51 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@uiw/codemirror-extensions-basic-setup@npm:4.25.14":
+  version: 4.25.14
+  resolution: "@uiw/codemirror-extensions-basic-setup@npm:4.25.14"
+  dependencies:
+    "@codemirror/autocomplete": "npm:^6.0.0"
+    "@codemirror/commands": "npm:^6.0.0"
+    "@codemirror/language": "npm:^6.0.0"
+    "@codemirror/lint": "npm:^6.0.0"
+    "@codemirror/search": "npm:^6.0.0"
+    "@codemirror/state": "npm:^6.0.0"
+    "@codemirror/view": "npm:^6.0.0"
+  peerDependencies:
+    "@codemirror/autocomplete": ">=6.0.0"
+    "@codemirror/commands": ">=6.0.0"
+    "@codemirror/language": ">=6.0.0"
+    "@codemirror/lint": ">=6.0.0"
+    "@codemirror/search": ">=6.0.0"
+    "@codemirror/state": ">=6.0.0"
+    "@codemirror/view": ">=6.0.0"
+  checksum: 10c0/9511b7caa1a2c543079205c44e37981da26218670765b224e87a29348fd80531b23ad102999febf48bdcf43f1897784c62cd855da14aa9879209fd874fba75c6
+  languageName: node
+  linkType: hard
+
+"@uiw/react-codemirror@npm:4.25.14":
+  version: 4.25.14
+  resolution: "@uiw/react-codemirror@npm:4.25.14"
+  dependencies:
+    "@babel/runtime": "npm:^7.18.6"
+    "@codemirror/commands": "npm:^6.1.0"
+    "@codemirror/state": "npm:^6.1.1"
+    "@codemirror/theme-one-dark": "npm:^6.0.0"
+    "@uiw/codemirror-extensions-basic-setup": "npm:4.25.14"
+    codemirror: "npm:^6.0.0"
+  peerDependencies:
+    "@babel/runtime": ">=7.11.0"
+    "@codemirror/state": ">=6.0.0"
+    "@codemirror/theme-one-dark": ">=6.0.0"
+    "@codemirror/view": ">=6.0.0"
+    codemirror: ">=6.0.0"
+    react: ">=17.0.0"
+    react-dom: ">=17.0.0"
+  checksum: 10c0/67065da46ffe5671a1aba77a97655f28b1972b9398d30b0c738bf6a4c2ab5a0c1d472adfe7c6a56e20c4674719fdf33d678d02fb451912e4aa2266e26a453cfe
+  languageName: node
+  linkType: hard
+
 "@uiw/react-codemirror@npm:^4.25.9":
   version: 4.25.12
   resolution: "@uiw/react-codemirror@npm:4.25.12"
@@ -4531,6 +4707,13 @@ __metadata:
   version: 2.2.5
   resolution: "attr-accept@npm:2.2.5"
   checksum: 10c0/9b4cb82213925cab2d568f71b3f1c7a7778f9192829aac39a281e5418cd00c04a88f873eb89f187e0bf786fa34f8d52936f178e62cbefb9254d57ecd88ada99b
+  languageName: node
+  linkType: hard
+
+"attr-accept@npm:^4.0.1":
+  version: 4.0.1
+  resolution: "attr-accept@npm:4.0.1"
+  checksum: 10c0/a97d7a188a461edaf4584322c33103d8cbdfde6b1465f92e0a7a93fe354fde9764e9e491720dbd4bacc0e7bcc6ec21c6b93eac5d7b9982fb57a922c15256e62a
   languageName: node
   linkType: hard
 
@@ -6088,7 +6271,7 @@ __metadata:
     "@grafana/runtime": "npm:13.3.1"
     "@grafana/schema": "npm:13.3.1"
     "@grafana/tsconfig": "npm:2.2.0"
-    "@grafana/ui": "npm:13.3.1"
+    "@grafana/ui": "npm:100.0.0"
     "@playwright/test": "npm:1.65.1"
     "@stylistic/eslint-plugin": "npm:^2.12.1"
     "@stylistic/eslint-plugin-ts": "npm:^2.9.0"
@@ -6223,6 +6406,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"fast-equals@npm:^5.4.0":
+  version: 5.4.8
+  resolution: "fast-equals@npm:5.4.8"
+  checksum: 10c0/404a7ba6cf6c41dfdbd92b315b43056274968867747fb2e899ec7e38213ef18a9bc883e8c6be917abc3bafc90e91360dddcd458ba9cad08b7350732d972b87fb
+  languageName: node
+  linkType: hard
+
 "fast-glob@npm:^3.2.9":
   version: 3.3.3
   resolution: "fast-glob@npm:3.3.3"
@@ -6261,6 +6451,13 @@ __metadata:
   version: 1.0.0
   resolution: "fast-shallow-equal@npm:1.0.0"
   checksum: 10c0/526c393c011ab5a0ca5a36c5ea25c9730acd027503ccbec6c7825397ab9375f51f67f14c8829b4c4b1ccccede695391dd14863a15e40a37fc4af08c1440a1b66
+  languageName: node
+  linkType: hard
+
+"fast-stringify@npm:^4.0.0":
+  version: 4.0.3
+  resolution: "fast-stringify@npm:4.0.3"
+  checksum: 10c0/fde6955c2ba4a96ab0c52f4103670b38eb7223bada3fa41864acda27814c777b5b3ec2ed05bc4bed705adb0e0fa326582d7fd983e5a6ed262f2927fbd66a089e
   languageName: node
   linkType: hard
 
@@ -6346,6 +6543,13 @@ __metadata:
   dependencies:
     tslib: "npm:^2.7.0"
   checksum: 10c0/fe827e0e95410aacfcc3eabc38c29cc36055257f03c1c06b631a2b5af9730c142ad2c52f5d64724d02231709617bda984701f52bd1f4b7aca50fb6585a27c1d2
+  languageName: node
+  linkType: hard
+
+"file-selector@npm:^5.0.3":
+  version: 5.0.3
+  resolution: "file-selector@npm:5.0.3"
+  checksum: 10c0/fd225c1038f56d25562fae203fe3262828ea72d7e81553a58f486d976c6f1a34bb8c74b8a89ea2c3a720cc25d9d2bcd77fd017a299ee6e1b3b3814c97ebe3704
   languageName: node
   linkType: hard
 
@@ -6816,6 +7020,13 @@ __metadata:
   dependencies:
     hermes-estree: "npm:0.25.1"
   checksum: 10c0/3abaa4c6f1bcc25273f267297a89a4904963ea29af19b8e4f6eabe04f1c2c7e9abd7bfc4730ddb1d58f2ea04b6fee74053d8bddb5656ec6ebf6c79cc8d14202c
+  languageName: node
+  linkType: hard
+
+"highlight-words-core@npm:2.0.0":
+  version: 2.0.0
+  resolution: "highlight-words-core@npm:2.0.0"
+  checksum: 10c0/12afa504745813295ca9a8a456786abd33162d7c1646b4e73fec23c0e4f1568f858ed0df060ca0faaddbd289cdb05bd8fe3239478ac7743500576408dc8d0e7a
   languageName: node
   linkType: hard
 
@@ -8462,6 +8673,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"micro-memoize@npm:^5.0.0":
+  version: 5.2.4
+  resolution: "micro-memoize@npm:5.2.4"
+  dependencies:
+    fast-equals: "npm:^5.4.0"
+    fast-stringify: "npm:^4.0.0"
+  checksum: 10c0/0ca9123fc7562f67f65b9aff6f58ce5cecec11bd5b25691da3ffec3e7164a2262a78482aaa9611812abb2b28cfdb9130b2cea85af47fc71de6f589aa4ce6f029
+  languageName: node
+  linkType: hard
+
 "micromatch@npm:^4.0.8":
   version: 4.0.8
   resolution: "micromatch@npm:4.0.8"
@@ -8898,7 +9119,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ol@npm:^10.7.0":
+"ol@npm:^10.10.0, ol@npm:^10.7.0":
   version: 10.11.0
   resolution: "ol@npm:10.11.0"
   dependencies:
@@ -9532,6 +9753,25 @@ __metadata:
   languageName: node
   linkType: hard
 
+"react-codemirror-merge@npm:^4.25.12":
+  version: 4.25.14
+  resolution: "react-codemirror-merge@npm:4.25.14"
+  dependencies:
+    "@babel/runtime": "npm:^7.18.6"
+    "@codemirror/merge": "npm:^6.1.2"
+    "@uiw/react-codemirror": "npm:4.25.14"
+  peerDependencies:
+    "@babel/runtime": ">=7.11.0"
+    "@codemirror/state": ">=6.0.0"
+    "@codemirror/theme-one-dark": ">=6.0.0"
+    "@codemirror/view": ">=6.0.0"
+    codemirror: ">=6.0.0"
+    react: ">=16.8.0"
+    react-dom: ">=16.8.0"
+  checksum: 10c0/8cb0d6001d26492327d14464454300682f6eb4476d224ad6cb34049788bb6b06da153731960ed3515202b25f6edaefee05e23518532556da64319d4723e086cc
+  languageName: node
+  linkType: hard
+
 "react-colorful@npm:^5.6.1":
   version: 5.8.1
   resolution: "react-colorful@npm:5.8.1"
@@ -9580,6 +9820,22 @@ __metadata:
   languageName: node
   linkType: hard
 
+"react-dropzone@npm:^20.0.0":
+  version: 20.2.3
+  resolution: "react-dropzone@npm:20.2.3"
+  dependencies:
+    attr-accept: "npm:^4.0.1"
+    file-selector: "npm:^5.0.3"
+  peerDependencies:
+    "@types/react": "*"
+    react: ">= 18"
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+  checksum: 10c0/84853581b7f44b043fc49eeaae5ef84b8539a044cd55e7b46e49d79aa179f156eec6a847cb0c202683839d4f1ae335cc4482c7efe84f691f445573f23379c067
+  languageName: node
+  linkType: hard
+
 "react-fast-compare@npm:^3.0.1":
   version: 3.2.2
   resolution: "react-fast-compare@npm:3.2.2"
@@ -9604,6 +9860,17 @@ __metadata:
   peerDependencies:
     react: ^0.14.0 || ^15.0.0 || ^16.0.0-0 || ^17.0.0-0 || ^18.0.0-0 || ^19.0.0-0
   checksum: 10c0/0d3a67f77b2116f9219de294659fd4b3663d082c6b3d6c59d9bfd63a95730642ad747cc20f4b98beca38062645405f0709208411c0369df919276a71c5406e82
+  languageName: node
+  linkType: hard
+
+"react-highlight-words@npm:^1.0.0":
+  version: 1.0.0
+  resolution: "react-highlight-words@npm:1.0.0"
+  dependencies:
+    highlight-words-core: "npm:2.0.0"
+  peerDependencies:
+    react: ^16.3.0 || ^17.0.0-0 || ^18.0.0-0 || ^19.0.0-0
+  checksum: 10c0/f834bc891a1175eb38f627981b68e130749ec5fe3054f4b12066fcbb83d88e05254a2d6613b70021d3be2fe76efd695662122f9e8e7c423cd4c1daa7717ba5bb
   languageName: node
   linkType: hard
 
@@ -9649,7 +9916,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-inlinesvg@npm:^4.5.0":
+"react-inlinesvg@npm:^4.5.0, react-inlinesvg@npm:^4.6.0":
   version: 4.6.0
   resolution: "react-inlinesvg@npm:4.6.0"
   dependencies:
